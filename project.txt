@@ -11,3 +11,6 @@ In this file i take all the important thing about project
 - style this card 
 - In javascript fetch all api info inside a array object 
 - use the api opject info and make card dinamically form javascript 
+
+
+- make documentation of this code 
