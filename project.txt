@@ -5,3 +5,9 @@ In this file i take all the important thing about project
 - style the navbar
 - commit the navbar
 - make all links in order list 
+
+
+- add 1 card 
+- style this card 
+- In javascript fetch all api info inside a array object 
+- use the api opject info and make card dinamically form javascript 
